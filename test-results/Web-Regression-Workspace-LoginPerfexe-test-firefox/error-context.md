@@ -1,0 +1,128 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - progressbar
+  - generic [ref=e5]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - img "StemeXe" [ref=e13] [cursor=pointer]
+        - link [ref=e16] [cursor=pointer]:
+          - /url: /pages/messages
+          - img [ref=e17]
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - link "Feed" [ref=e22] [cursor=pointer]:
+            - /url: /pages/news
+            - generic [ref=e24]: Feed
+          - link "Activities" [ref=e26] [cursor=pointer]:
+            - /url: /pages/activities?activityType=ss
+            - generic [ref=e28]: Activities
+          - link "Projects" [ref=e30] [cursor=pointer]:
+            - /url: /pages/engagement/project/list
+            - generic [ref=e32]: Projects
+          - link "Requests" [ref=e34] [cursor=pointer]:
+            - /url: /pages/applications
+            - generic [ref=e36]: Requests
+          - link "Score Card" [ref=e38] [cursor=pointer]:
+            - /url: /pages/scoreCard?scorecardType=ss
+            - generic [ref=e40]: Score Card
+          - link "Library" [ref=e42] [cursor=pointer]:
+            - /url: /pages/products
+            - generic [ref=e44]: Library
+        - generic [ref=e45]:
+          - link "Workspace" [ref=e49] [cursor=pointer]:
+            - /url: /pages/workspace-lb
+            - generic [ref=e51]: Workspace
+          - link "Profile" [ref=e53] [cursor=pointer]:
+            - /url: /pages/profile
+            - generic [ref=e55]: Profile
+    - generic [ref=e59]:
+      - link "Feed" [ref=e62] [cursor=pointer]:
+        - /url: /pages/news
+      - generic [ref=e63]:
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - img "https://idenediprod.blob.core.windows.net/profileimages/QQReo48GFkKhQ8YqlZQ0EQ" [ref=e71]
+              - generic [ref=e72]:
+                - generic [ref=e73]:
+                  - generic [ref=e74]: Ahmad El Chayati
+                  - generic [ref=e76]: 11 days ago
+                - generic [ref=e77]: Member
+            - button [ref=e78] [cursor=pointer]:
+              - img [ref=e80]
+          - generic [ref=e85]:
+            - paragraph [ref=e86]:
+              - strong [ref=e87]: Welcome to everyone who is onboarding.
+            - paragraph [ref=e88]
+            - paragraph [ref=e89]:
+              - text: You were selected because you stand out. You are part of an
+              - strong [ref=e90]: elite
+              - text: group brought together for your capability, mindset, and potential. This is not just about joining a company-it is about joining a journey where excellence, ownership, and continuous learning matter.
+            - paragraph [ref=e91]
+            - paragraph [ref=e92]: Together, we will build, improve, and create real success. Your growth and our success are closely linked, and what we achieve next will be shaped by the standards we set and the commitment we bring as one team.
+            - paragraph [ref=e93]
+            - paragraph [ref=e94]:
+              - strong [ref=e95]: Welcome aboard.
+          - generic [ref=e98]:
+            - button [ref=e99] [cursor=pointer]:
+              - img [ref=e101]
+            - generic [ref=e103]: "14"
+            - button [ref=e104] [cursor=pointer]:
+              - img [ref=e106]
+            - generic [ref=e108]: "7"
+        - generic [ref=e111]:
+          - generic [ref=e114]:
+            - generic [ref=e115]: Comments (7)
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - generic [ref=e119]:
+                  - img "./assets/images/member_default_avatar.png" [ref=e123]
+                  - generic [ref=e124]:
+                    - generic [ref=e125]: Joelle Jibai
+                    - generic [ref=e126]: Feb 13, 2026 02:12 PM
+                - generic [ref=e129]: Thank you Ahmad, looking forward to being part of this journey
+              - generic [ref=e130]:
+                - generic [ref=e132]:
+                  - img "https://idenediprod.blob.core.windows.net/profileimages-small/MDBwr607rUidCEu15PVCag" [ref=e136]
+                  - generic [ref=e137]:
+                    - generic [ref=e138]: Fahad Ali Shah
+                    - generic [ref=e139]: Feb 10, 2026 01:02 PM
+                - generic [ref=e142]: Thank you Ahmad, excited to be part of this new team and the journey. much appreciated.
+              - generic [ref=e143]:
+                - generic [ref=e144]:
+                  - generic [ref=e145]:
+                    - img "https://idenediprod.blob.core.windows.net/profileimages-small/E725ITRUP06_nVHZuJVc3Q" [ref=e149]
+                    - generic [ref=e150]:
+                      - generic [ref=e151]: Abdul Wahab Ilyas
+                      - generic [ref=e152]: Feb 10, 2026 09:00 AM
+                  - button [ref=e153] [cursor=pointer]:
+                    - img [ref=e155]: more_vert
+                - generic [ref=e159]:
+                  - text: Thank you Ahmed! for the confidence and trust. I’m honored to be part of this group and excited for
+                  - generic [ref=e160] [cursor=pointer]: Show More
+              - generic [ref=e161]:
+                - generic [ref=e163]:
+                  - img "https://idenediprod.blob.core.windows.net/profileimages-small/degp0FEczUW1TwEotsDYBA" [ref=e167]
+                  - generic [ref=e168]:
+                    - generic [ref=e169]: Serhii Tereshchenko
+                    - generic [ref=e170]: Feb 09, 2026 03:58 PM
+                - generic [ref=e173]: Thanks! appreciate it.
+              - generic [ref=e174]:
+                - generic [ref=e176]:
+                  - img "https://idenediprod.blob.core.windows.net/profileimages-small/w1IOT7QUfkyXbqSE6kgs5A" [ref=e180]
+                  - generic [ref=e181]:
+                    - generic [ref=e182]: Ali Raza
+                    - generic [ref=e183]: Feb 09, 2026 02:45 PM
+                - generic [ref=e186]: Thanks Ahmad excited to be part of the journey and contribute to our shared success.
+              - generic [ref=e187]:
+                - generic [ref=e189]:
+                  - img "https://idenediprod.blob.core.windows.net/profileimages-small/Sp7pJRxiOEu0Mipk34vGcg" [ref=e193]
+                  - generic [ref=e194]:
+                    - generic [ref=e195]: Ali Shahzad
+                    - generic [ref=e196]: Feb 09, 2026 11:25 AM
+                - generic [ref=e199]: Honored to be here. I look forward to working together and contributing to our shared success.
+              - button "Load More" [ref=e202] [cursor=pointer]: Load More
+          - textbox "Add comment here..." [ref=e208]
+```
